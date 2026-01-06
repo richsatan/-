@@ -1,0 +1,9 @@
+
+{
+  "name": "AI 自动改卷助手",
+  "description": "基于 Gemini 视觉能力的自动化阅卷辅助工具，支持屏幕抓取、手写识别、评分建议及工作流管理。",
+  "requestFramePermissions": [
+    "camera",
+    "display-capture"
+  ]
+}
